@@ -9,7 +9,7 @@ Built for Middlesex University Mauritius coursework requirements (along with sel
 - **Express Backend GitHub Repository:** `https://github.com/maazi-paschal/bloomers-backend-M01140018`
 - **Render Live `/lessons` Endpoint:** `https://bloomers-backend-m01140018.onrender.com`
 - **Vue Frontend GitHub Repository:** `https://github.com/maazi-paschal/bloomers-frontend-M01140018`
-- **GitHub Pages Live Frontend:** `https://maazi-paschal.github.io/bloomers-frontend-M01140018`
+- **GitHub Pages Live Frontend:** `https://maazi-paschal.github.io/bloomers-frontend-M01140018/`
 
 
 ## **Tech Stack & Dependencies**
